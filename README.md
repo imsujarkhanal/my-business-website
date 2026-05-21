@@ -69,13 +69,7 @@ cd my-business-website
 
 3. Open `index.html` in your browser.
 
-For the best local experience, you can also run a simple local server from the project folder:
 
-```bash
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
 
 ## Author
 
